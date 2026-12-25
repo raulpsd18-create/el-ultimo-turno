@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>El último turno</title>
+<meta name="claude:search" content="Videojuego de historia en 3D para ordenador: un bombero recorre los pueblos del valle del Ebro, aturde a los vecinos infectados por un virus inteligente y los cura con vacunas. Aventura de acción en primera persona con gráficos realistas, misiones, jefes, mejoras y diez capítulos. Juego de zombis tipo aventura postapocalíptica, en español, con teclado y ratón.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Saira+Stencil+One&display=swap">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="vin"></div><div id="dano"></div><div id="golpes"></div>
+<div id="hud" hidden>
+  <div id="est">
+    <div class="b salud"><i></i><span></span></div>
+    <div class="b esp"><i></i><span></span></div>
+    <div class="b aire"><i></i></div>
+    <div id="inv"></div>
+  </div>
+  <div id="obj"></div>
+  <div id="mm"><canvas id="mini" width="190" height="190"></canvas><div id="pob"></div></div>
+  <div id="jefe" hidden><b></b><div class="b"><i></i></div></div>
+  <div id="mira"></div>
+  <div id="pin" hidden><i></i><span></span></div>
+  <div id="fle"></div>
+  <div id="pr" hidden></div>
+  <div id="ayu" hidden></div>
+</div>
+<div id="avisos"></div>
+<div id="radio" hidden></div>
+<div id="cartel" hidden></div>
+<div id="di" hidden><div class="ret"></div><div class="tx"><b></b><small></small><p></p><em>Pulsa E o haz clic para seguir</em></div></div>
+<div id="cap" hidden></div>
+<div id="negro"></div>
+<div id="espera" hidden></div>
+<div id="carga"><span>Cargando el valle…</span><i></i></div>
+<script src="vendor/three.min.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/realismo.js"></script>
+<script src="js/mundo.js"></script>
+<script src="js/personajes.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/vista.js"></script>
+<script src="js/juego.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

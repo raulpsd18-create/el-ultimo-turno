@@ -1,0 +1,6 @@
+EL ULTIMO TURNO
+
+1. Descomprime la carpeta entera (clic derecho > Extraer todo).
+2. Abre index.html con doble clic (Chrome o Edge).
+
+No hace falta cuenta ni internet.
