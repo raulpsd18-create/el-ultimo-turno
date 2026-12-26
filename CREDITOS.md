@@ -1,7 +1,7 @@
 # Créditos
 
 - **Personas, animales y animaciones**: Microsoft Rocketbox Avatar Library, licencia MIT. Convertidos y comprimidos para el juego. https://github.com/microsoft/Microsoft-Rocketbox
-- **Texturas, objetos y cielos**: Poly Haven, licencia CC0 (dominio público). https://polyhaven.com
+- **Texturas, objetos, armas (pistola, fusil de cerrojo, granada, caja de munición) y cielos**: Poly Haven, licencia CC0 (dominio público). https://polyhaven.com
 - **Motor 3D**: three.js, licencia MIT. https://threejs.org
 
 ## Licencia MIT
